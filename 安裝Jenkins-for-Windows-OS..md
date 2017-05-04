@@ -15,3 +15,17 @@
 http://localhost:8080/
 ![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step2-2)
 
+3. 系統解鎖
+* 打開檔案總管路徑"C:\Program Files (x86)\Jenkins\secrets"，以文字編輯器打開檔案"initalAdminPassword"，檔案內容會顯示系統解鎖密碼。
+![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step2-3)
+
+* 輸入上述的初始化解鎖密碼後，按下［Continue］。
+![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step2-4)
+
+4. 安裝套件選擇
+* 選擇［Install suggested plugins］來安裝較為常用的套件，日後可在管理介面中進行套件增刪。
+![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step4-1)
+
+* 常用plugins安裝清單
+![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step4-2)
+
