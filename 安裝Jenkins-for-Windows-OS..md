@@ -29,3 +29,10 @@ http://localhost:8080/
 * 常用plugins安裝清單
 ![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step4-2)
 
+5. 設定系統管理員
+![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step5-1)
+
+* 設定完成，開始使用Jenkins！
+![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_step5-2)
+
+
