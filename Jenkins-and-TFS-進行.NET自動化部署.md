@@ -8,9 +8,10 @@
   - MSBuild Plugin
 ![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_auto_step1-2.jpg)
 
-  - [Team Foundation Server plugin for Jenkins](https://github.com/jenkinsci/tfs-plugin)
+  - 參考國外做法 [Team Foundation Server plugin for Jenkins](https://github.com/jenkinsci/tfs-plugin)
 
   - 設定新增作業
+
 ![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_auto_step2-2.jpg)
   
   - 選擇新增free style作業
