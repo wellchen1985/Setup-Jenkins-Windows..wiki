@@ -23,7 +23,6 @@
     - Name 為remote name
     - Refspec 輸入 +refs/heads/*:refs/remotes/origin/* +refs/pull/*:refs/remotes/origin-pull/*
     - Branch Specifier 輸入branch版本
-![](https://raw.githubusercontent.com/wellchen1985/Setup-Jenkins-Windows./master/Jenkins_auto_step2-1.jpg)
 
 
 # 從TFS設定與Jenkins整合 hooks
